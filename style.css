@@ -434,3 +434,37 @@ input[type="color"] {
   border-color: white;
   box-shadow: 0 0 18px rgba(255, 255, 255, 0.35);
 }
+
+.marquee {
+  width: 100%;
+  overflow: hidden;
+  background: #171717;
+  color: white;
+  padding: 20px 0;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 20s linear infinite;
+}
+
+.marquee-track span {
+  font-size: 48px;
+  font-weight: 900;
+  white-space: nowrap;
+  padding-right: 40px;
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
