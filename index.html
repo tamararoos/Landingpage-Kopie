@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Music Experience</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ANIMIERTER HINTERGRUND -->
+    <canvas id="visualizer"></canvas>
+
+    <!-- LANDINGPAGE INHALT -->
+    <main class="content">
+      <h1>
+        DAS SOMMERHIGLIGHT <br />
+        AUF DEM HEITERE
+      </h1>
+
+      <h2>FESTIVAL COUNTDOWN</h2>
+
+      <div class="countdown" id="countdown">
+        <div class="box">
+          <span class="number" id="days">00</span
+          ><span class="label">Tage</span>
+        </div>
+        <div class="box">
+          <span class="number" id="hours">00</span
+          ><span class="label">Stunden</span>
+        </div>
+        <div class="box">
+          <span class="number" id="minutes">00</span
+          ><span class="label">Minuten</span>
+        </div>
+        <div class="box">
+          <span class="number" id="seconds">00</span
+          ><span class="label">Sekunden</span>
+        </div>
+      </div>
+
+      <figure class="artist-card">
+        <img src="assets/images/julex.jpg" alt="JULE X & FRIENDS" />
+        <figcaption>JULE X & FRIENDS</figcaption>
+        <div
+          class="artist-card-scrim"
+          id="artistCardScrim"
+          aria-hidden="true"
+        ></div>
+        <canvas
+          class="artist-card-scratch"
+          id="artistCardScratch"
+          aria-hidden="true"
+        ></canvas>
+      </figure>
+
+      <div class="song-buttons">
+        <button class="song-button" data-song="assets/audio/song1.mp3">
+          <img class="song-cover" src="assets/images/Bonezmc.jpg" alt="" />
+          <span>BONEZ MC</span>
+        </button>
+
+        <button class="song-button" data-song="assets/audio/song2.mp3">
+          <img class="song-cover" src="assets/images/samuhaber.jpg" alt="" />
+          <span>SAMU HABER</span>
+        </button>
+
+        <button class="song-button" data-song="assets/audio/song3.mp3">
+          <img class="song-cover" src="assets/images/julex.jpg" alt="" />
+          <span>JULE X & FRIENDS</span>
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
